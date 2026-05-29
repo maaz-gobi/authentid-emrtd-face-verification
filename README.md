@@ -1,5 +1,35 @@
 # AuthentID — eMRTD Biometric Facial Verification
 
+<!-- recruiter-snapshot:start -->
+## Recruiter Snapshot
+
+**What this shows:** Identity verification concept that matches a live face against the authenticated photo from an electronic identity document chip.
+
+**My role / team role:** Prepared the verification workflow, biometric/KYC positioning, architecture documentation, and showcase material for technical review.
+
+**Public proof:** Architecture and README explain the chip-level identity workflow, verification use case, and implementation boundaries.
+
+**Tech and implementation areas:**
+- Face recognition
+- eMRTD/e-passport workflow
+- KYC verification
+- Python backend concepts
+- Secure verification architecture
+
+**Relevant roles this project supports:**
+- Computer Vision Developer
+- KYC/Identity Verification Engineer
+- AI Product Engineer
+- Backend Automation Developer
+
+## Source Code Access
+
+This is a public case-study repository. The production source code is private because it may contain proprietary business logic, client workflows, credentials, deployment details, or reusable internal implementation patterns. The public repo is intentionally focused on the product, screenshots, workflow, architecture, and evaluation material.
+
+For technical review, we can provide a live demo walkthrough, private repository access under NDA, a code screen-share, architecture review, or redacted implementation samples.
+<!-- recruiter-snapshot:end -->
+
+
 > **Prove a person is who their ID card says they are — verified against the card's own chip, not a printed photo.**
 
 AuthentID is an identity-verification system that reads the cardholder's
